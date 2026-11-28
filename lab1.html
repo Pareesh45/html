@@ -1,0 +1,411 @@
+<!DOCTYPE html>  
+<html lang="en">  
+  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  
+    <title>Hospital Patient Appointment Management</title>  
+  
+    <style>  
+        * {  
+            box-sizing: border-box;  
+        }  
+  
+        body {             font-family: Arial, 
+sans-serif;             margin: 0;             
+background-color: #f4f8fb;             
+color: #333;             line-height: 1.6;  
+        }  
+  
+        header {             background
+color: #0077b6;             color: white;  
+            text-align: center;             
+padding: 20px;  
+        }  
+ 
+  
+        nav {  
+            background-color: #023e8a;             
+padding: 12px;             text-align: 
+center;  
+        }  
+  
+        nav a {             color: 
+white;             text-decoration: 
+none;             margin: 15px;             
+font-weight: bold;  
+        }  
+  
+        nav a:hover,         nav a:focus {             
+text-decoration: underline;  
+        }  
+  
+        main {             max
+width: 1000px;             
+margin: auto;             
+padding: 20px;  
+        }  
+  
+        section {             background
+color: white;             padding: 
+20px;             margin-bottom: 
+20px;             border-radius: 8px;  
+        }  
+ 
+  
+        h2 {  
+            color: #0077b6;  
+        }  
+  
+        article {             padding: 10px;             
+margin-bottom: 10px;             border
+bottom: 1px solid #ddd;  
+        }  
+  
+        form {             display: flex;             
+flex-direction: column;             
+gap: 12px;  
+        }  
+  
+        label {             font
+weight: bold;  
+        }  
+  
+        input,  
+select,  
+        textarea {             padding: 
+12px;             border: 1px solid 
+#999;             border-radius: 
+5px;             width: 100%;             
+font-size: 16px;  
+        }  
+ 
+  
+        input:focus,         select:focus,         
+textarea:focus {             outline: 
+3px solid #90e0ef;             border
+color: #0077b6;  
+        }  
+  
+        button {             background
+color: #0077b6;             color: white;             
+padding: 12px;             border: none;             
+border-radius: 5px;             cursor: 
+pointer;             font-size: 16px;  
+        }  
+  
+        button:hover {             background
+color: #023e8a; }  
+  
+        button:focus {             outline: 
+3px solid #90e0ef;  
+        }  
+  
+        footer {  
+            background-color: #023e8a;             
+color: white;             text-align: 
+center;             padding: 15px;  
+        }  
+  
+ 
+        .required {             
+color: red;  
+        }  
+  
+        .skip-link {             
+position: absolute;             
+left: -9999px;  
+        }  
+  
+        .skip-link:focus {             
+left: 10px;             top: 
+10px;             background: 
+white;             padding: 
+10px;             z-index: 
+1000;  
+}  
+  
+        @media (max-width: 600px) {  
+            nav a {                 
+display: block;                 
+margin: 8px;  
+            }  
+        }  
+    </style>  
+</head>  
+  
+<body>  
+ 
+  
+    <a href="#main-content" class="skip-link">  
+        Skip to main content  
+    </a>  
+  
+    <!-- Header -->  
+    <header>  
+        <h1>City Care Hospital</h1>  
+        <p>Your Health Is Our Priority</p>  
+    </header>  
+  
+    <!-- Navigation -->  
+    <nav aria-label="Main navigation">  
+        <a href="#home">Home</a>  
+        <a href="#services">Services</a>  
+        <a href="#doctors">Doctors</a>  
+<a href="#appointment">Book Appointment</a>  
+        <a href="#contact">Contact</a>  
+    </nav>  
+  
+    <!-- Main Content -->  
+    <main id="main-content">  
+  
+        <!-- Home Section -->  
+        <section id="home" aria-labelledby="home-heading">  
+  
+            <h2 id="home-heading">Welcome to City Care Hospital</h2>  
+ 
+  
+            <p>  
+                City Care Hospital provides quality healthcare services                 
+with experienced doctors and modern medical facilities.                 Our 
+mission is to provide safe and affordable healthcare                 to every 
+patient.  
+            </p>  
+  
+        </section>  
+  
+        <!-- Hospital Services -->  
+        <section id="services" aria-labelledby="services-heading">  
+  
+            <h2 id="services-heading">Our Hospital Services</h2>  
+  
+            <article>  
+                <h3>Emergency Care</h3>  
+                <p>24/7 emergency medical services for patients.</p>  
+            </article>  
+  
+            <article>  
+                <h3>Cardiology</h3>  
+                <p>Advanced diagnosis and treatment for heart diseases.</p>  
+            </article>  
+  
+            <article>  
+                <h3>Orthopedics</h3>  
+ 
+                <p>Treatment for bone, joint and muscle problems.</p>  
+            </article>  
+  
+            <article>  
+                <h3>General Medicine</h3>  
+                <p>Medical consultation and general health checkups.</p>  
+            </article>  
+  
+        </section>  
+  
+        <!-- Doctor Information -->  
+        <section id="doctors" aria-labelledby="doctors-heading">  
+  
+            <h2 id="doctors-heading">Our Doctors</h2>  
+  
+            <article>  
+                <h3>Dr. Ravi Kumar</h3>  
+                <p>Specialization: Cardiologist</p>  
+<p>Experience: 10 Years</p>  
+            </article>  
+  
+            <article>  
+                <h3>Dr. Priya Sharma</h3>  
+                <p>Specialization: Orthopedic Specialist</p>  
+                <p>Experience: 8 Years</p>  
+            </article>  
+  
+ 
+            <article>  
+                <h3>Dr. Arun Kumar</h3>  
+                <p>Specialization: General Physician</p>  
+                <p>Experience: 12 Years</p>  
+            </article>  
+  
+        </section>  
+  
+        <!-- Appointment Form -->  
+        <section id="appointment" aria-labelledby="appointment-heading">  
+  
+            <h2 id="appointment-heading">Book a Patient Appointment</h2>  
+  
+            <p>  
+                Fields marked with <span class="required">*</span>                 
+are mandatory.  
+            </p>  
+  
+            <form action="#" method="post">  
+  
+<!-- Patient Name -->  
+                <label for="patient-name">  
+                    Patient Name <span class="required">*</span>  
+                </label>  
+  
+                <input                     type="text"                     
+id="patient-name"                     
+ 
+name="patientName"                     
+placeholder="Enter your full name"  
+                    required                     
+minlength="3"                     
+autocomplete="name">  
+  
+                <!-- Email -->  
+                <label for="email">  
+                    Email Address <span class="required">*</span>  
+                </label>  
+  
+                <input                     type="email"                     
+id="email"                     name="email"                     
+placeholder="example@gmail.com"  
+                    required  
+                    autocomplete="email">  
+                <!--  
+                 
+                     
+                 
+  
+Phone -->  
+<label for="phone">  
+Mobile Number <span class="required">*</span>  
+</label>  
+                <input                     type="tel"                     
+id="phone"                     name="phone"                     
+placeholder="Enter 10-digit mobile number"                     
+pattern="[6-9][0-9]{9}"                     maxlength="10"                     
+required                     autocomplete="tel">  
+  
+                <!-- Age -->  
+                <label for="age">  
+                    Patient Age <span class="required">*</span>  
+                </label>  
+  
+                <input                     
+type="number"                     
+id="age"                     
+name="age"                     
+min="1"                     
+max="120"                     
+required> Gender -->  
+                <!--  
+                 
+                     
+                 
+  
+<label for="gender">  
+Gender <span class="required">*</span>  
+</label>  
+                <select id="gender" name="gender" required>  
+                    <option value="">Select Gender</option>  
+                    <option value="male">Male</option>  
+                    <option value="female">Female</option>  
+                    <option value="other">Other</option>  
+                    <option value="prefer-not-to-say">  
+                        Prefer not to say  
+                    </option>  
+                </select>  
+  
+                <!-- Department -->  
+                <label for="department">  
+                    Select Department <span class="required">*</span>  
+                </label>  
+  
+                <select id="department" name="department" required>  
+                    <option value="">Select Department</option>  
+                    <option value="cardiology">Cardiology</option>  
+                    <option value="orthopedics">Orthopedics</option>  
+                <!--  
+                 
+                     
+                 
+  
+                    <option value="general">General Medicine</option>  
+                    <option value="emergency">Emergency Care</option>  
+                </select>  
+Appointment Date -->  
+<label for="date">  
+Appointment Date <span class="required">*</span>  
+</label>  
+                <input                     
+type="date"                     
+id="date"  
+                    name="appointmentDate"  
+                    required>  
+  
+                <!-- Appointment Time -->  
+                <label for="time">  
+                    Appointment Time <span class="required">*</span>  
+                </label>  
+  
+                <input                     
+type="time"                     
+id="time"  
+                    name="appointmentTime"  
+                <!--  
+                 
+                     
+                 
+  
+                    required>  
+  
+                <!-- Message -->  
+                <label for="message">  
+                    Describe Your Health Problem  
+                </label>  
+  
+                <textarea  
+ 
+                    id="message"                     
+name="message"                     rows="4"  
+                    placeholder="Enter your health problem">  
+                </textarea>  
+  
+                <!-- Submit -->  
+                <button type="submit">  
+                    Book Appointment  
+                </button>  
+  
+                <button type="reset">  
+                    Clear Form  
+                </button>  
+  
+            </form>  
+  
+        </section>  
+  
+        <!-- Contact Information -->  
+        <section id="contact" aria-labelledby="contact-heading">  
+  
+            <h2 id="contact-heading">Contact Us</h2>  
+  
+            <address>  
+                City Care Hospital<br>  
+                Main Road, Vijayawada, Andhra Pradesh<br>  
+                Phone: <a href="tel:+919876543210">  
+ 
+                    +91 9876543210  
+                </a><br>  
+                Email: <a href="mailto:citycare@example.com">                     
+citycare@example.com  
+                </a>  
+            </address>  
+  
+        </section>  
+  
+    </main>  
+  
+    <!-- Footer -->  
+    <footer>  
+        <p>&copy; 2026 City Care Hospital. All Rights Reserved.</p>  
+    </footer>  
+  
+</body>  
+</html>  
+  
+  
+ 
